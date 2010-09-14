@@ -29,3 +29,5 @@ h2. Computer Setup
 Each individual computer needs minimal setup. The current version of MoM requires Mozilla Firefox be installed to access the program. Patient check-in computers also need some minor tweaks to print proper margins for patient carts. Since the requirements to run MoM software are so low bare bones computers running a custom version of linux is recommended. 
 
 Digital X-Ray computers will need to run Windows so that Dexis can be installed. These machines will also use Mozilla Firefox to access MoM. A samba share is also required for the Dexis integrator to communicate with MoM. This should be mapped as a network drive on each x-ray station.
+
+Next: [[Benefits]]
