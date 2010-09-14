@@ -18,7 +18,7 @@ h2. Digital X-Ray
 
 The current version of MoM only works with Dexis. It interfaces with Dexis through the Dexis Integrator so that patient information doesn’t need to be keyed twice. This allows patients to flow rapidly through the x-ray area while still capturing and tracking all patient information.
 
-h2. Setup
+h2. Pre-Clinic Software Setup
 
 Initial MoM setup requires a high level of technical ability. Experience in UNIX server administration is essential for a proper deploy. Taking the time to ensure the server is properly setup can mean the difference between seeing 2,000 patients vs 200. This is the most critical piece of the MoM software as it serves it up to all other computers on the network.
 
