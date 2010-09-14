@@ -1,0 +1,3 @@
+MoM software was designed to enforce a clinic flow which has been proven to work two years in a row. It provides up to the minute statistics on every aspect of the clinic: Patient flow, total care provided, patient count, and so much more. 
+
+Lastly it eliminates the need to key or re-key thousands of patient charts and surveys. MoM allows everything to be captured the day of the clinic when you have the most volunteers.
