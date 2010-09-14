@@ -19,6 +19,7 @@ Some patients may be sent to radiology before they go on to receive their treatm
 This area will not have any data entry volunteers so during the radiology department’s training they must be instructed on the softwares use. It helps if the lead for the department is comfortable using the software so that they can provide tier one support.
 
 When a patient sits in an x-ray station they are loaded in the software by looking up their chart number. Then they are exported to dexis and all x-rays are taken through dexis.
+
 Once this is done any procedures taken are keyed into the software and the patient is sent to pickup their printed x-rays. This process is repeated for the next patient and is the same for any portable x-ray stations on the clinic floor.
 
 h2. Treatment Areas
