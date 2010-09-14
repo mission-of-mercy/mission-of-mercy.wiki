@@ -1,1 +1,0 @@
-Welcome to the mission_of_mercy wiki!
