@@ -1,0 +1,31 @@
+Once all the hardware is acquired there is still a significant amount of prep work to be done to the software.
+
+h2. Software Cost
+
+The software’s creator has released MoM to the public and is currently maintaining an open-source generic branch of the software. This means clinics do not have to pay any money for the software. However, as stated above, there are external costs associated with the technology footprint which the software creates.
+
+Additionally the software may need modifications depending on clinic flow and required data elements. The developer of MoM has made himself available for a limited time to consult with clinics on a state by state basis until a sustainable national plan can be developed.
+
+h2. MoM Software Modification
+
+The current version of MoM was specifically tailored for the CT clinic. As a result there may be additional fields which need to be captured during the patient’s visit to the clinic. There also may be fields which simply do not apply to other clinics. 
+
+There will be cases when the software will need to be modified. Ideally this would be done by a local volunteer who is familiar with the Ruby programing language. That local programmer can coordinate with the MoM project’s maintainer and create a specially customized version of MoM for their clinic. 
+
+Even if changes are not necessary a local programmer should be sought out for day-of support and pre-clinic configuration. Remember that once integrated, the software / technology becomes a vital part of the clinic’s flow. Any downtime results in less patients being seen during the clinic’s operating hours.
+
+h2. Digital X-Ray
+
+The current version of MoM only works with Dexis. It interfaces with Dexis through the Dexis Integrator so that patient information doesn’t need to be keyed twice. This allows patients to flow rapidly through the x-ray area while still capturing and tracking all patient information.
+
+h2. Setup
+
+Initial MoM setup requires a high level of technical ability. Experience in UNIX server administration is essential for a proper deploy. Taking the time to ensure the server is properly setup can mean the difference between seeing 2,000 patients vs 200. This is the most critical piece of the MoM software as it serves it up to all other computers on the network.
+
+Experience in deploying rails to apache / passenger / mysql is also required.
+
+h2. Computer Setup
+
+Each individual computer needs minimal setup. The current version of MoM requires Mozilla Firefox be installed to access the program. Patient check-in computers also need some minor tweaks to print proper margins for patient carts. Since the requirements to run MoM software are so low bare bones computers running a custom version of linux is recommended. 
+
+Digital X-Ray computers will need to run Windows so that Dexis can be installed. These machines will also use Mozilla Firefox to access MoM. A samba share is also required for the Dexis integrator to communicate with MoM. This should be mapped as a network drive on each x-ray station.
