@@ -14,3 +14,5 @@ Implementing the MoM software requires a larger than normal technology footprint
 Such a large technology footprint requires a dedicated support team to setup, maintain, and tear down for each clinic. During clinic operating hours it is recommended that at least 2-3 dedicated support personnel are on site to provide assistance. 
 
 The CT Mission of Mercy was fortunate enough to find an IT vendor who specializes in dental technology integration to both provide hardware and human support for the clinic. This was vital in making the software solution affordable. 
+
+Next: [[Software Information]]
