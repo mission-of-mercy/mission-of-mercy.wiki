@@ -1,7 +1,3 @@
-h1. Mission of Mercy Software
-
-h2. About
-
 Mission of Mercy software was first created to streamline patient intake, x-ray, and check-out processes for the 2009 Connecticut Mission of Mercy dental clinic.
 
 h2. FAQs
