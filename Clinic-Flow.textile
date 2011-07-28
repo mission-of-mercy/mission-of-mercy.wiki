@@ -30,10 +30,8 @@ Once patients are done receiving their treatment in a given area they then check
 
 *Patients can check out several times if they are having several procedures done in different areas. The patient should check out before leaving one area for treatment in another. This ensures that all procedures will be collected accurately. 
 
-Once all procedures have been entered the patient can be escorted to the exit. Their chart should be filed kept by the data entry volunteers and any additional paperwork, wavers or x-rays, stapled to it.
+Once all procedures have been entered the patient can be escorted to the exit. Their chart should be filed by the data entry volunteers and any additional paperwork, wavers or x-rays, stapled to it.
 
 h2. Pharmacy
 
-If a patient was prescribed medicine that is being filled at the clinic they should then go to pick it up. If possible it is recommended to have the pharmacy close to another checkout area. If that is possible then prescriptions can be captured at the end of the checkout saving time.
-
-If not possible another computer station should be setup in the pharmacy. A data entry volunteer or pharmacist would look the patient up via chart number and flag which prescriptions they are being given.
+If a patient was prescribed medicine that is being filled at the clinic they should then go to pick it up. Another computer station should be setup in the pharmacy area and a data entry volunteer or pharmacist will look the patient up via chart number and flag which prescriptions they are being given.
