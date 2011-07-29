@@ -7,7 +7,7 @@ In the address bar type about:config then enter
 **Suppress Print Dialog**
 
 - Right click in the white space and select New > Boolean
-- Create a new string called print.always_print_silent and set it to True
+- Create a new string called `print.always_print_silent` and set it to `True`
 
 **Margins (string values)**
 
