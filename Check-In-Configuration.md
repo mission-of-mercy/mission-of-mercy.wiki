@@ -1,0 +1,31 @@
+## Firefox Config
+
+### Printer Setup
+
+In the address bar type about:config then enter
+
+**Suppress Print Dialog**
+
+- Right click in the white space and select New > Boolean
+- Create a new string called print.always_print_silent and set it to True
+
+**Margins (string values)**
+
+```
+print.print_margin_left: 0
+print.print_margin_right: 0
+print.print_margin_top: -0.5
+```
+
+**Header Information**
+
+```
+print.print_footerleft: ”” 
+print.print_headerleft: ””
+```
+
+### Form Security
+
+Turn off password / form history:
+
+> Edit > Preferences > Privacy > Use Custom Settings > Don’t remember anything!
