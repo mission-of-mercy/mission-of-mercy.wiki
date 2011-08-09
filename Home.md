@@ -1,4 +1,4 @@
-# Overview & History
+## Overview & History
 
 The Mission of Mercy software, or MoM for short, is a web-based software solution created for the 2009 Connecticut Mission of Mercy clinic. The project’s goal is to streamline patient intake, digital x-ray, and check-out processes during the clinic’s operating hours.
 
