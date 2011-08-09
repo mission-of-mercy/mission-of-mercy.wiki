@@ -1,5 +1,6 @@
 ## Software / Clinic Guide
 
+- [[Home]]
 - [[Technology Footprint]]
 - [[Software Information]]
 - [[Benefits]]
