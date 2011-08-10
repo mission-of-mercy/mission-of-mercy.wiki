@@ -17,3 +17,12 @@
 - Change administrator and general account passwords via the web application.
 - Add procedures and pre-meds via the web application [Must be logged in as an administrator]
 
+## Restoring from Backup
+
+1. Copy the latest .backup file to the new server.
+2. Run the following command, replacing `/somepath/somedb.backup` with the correct path/file name
+    
+```bash
+pg_restore --host=localhost --dbname=mom-production --username=root /path/to/somedb.backup
+```
+*Note: The root password for postgres can be found in `/home/deploy/mom/shared/database.yml`*
