@@ -20,7 +20,7 @@
 ## Restoring from Backup
 
 1. Copy the latest .backup file to the new server.
-2. Run the following command, replacing `/somepath/somedb.backup` with the correct path/file name
+2. Run the following command, replacing `/path/to/somedb.backup` with the correct path/file name
     
 ```bash
 pg_restore --host=localhost --dbname=mom-production --username=root /path/to/somedb.backup
