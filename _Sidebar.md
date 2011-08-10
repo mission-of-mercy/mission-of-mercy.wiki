@@ -8,5 +8,5 @@
 
 ## Configuration Documents
 
-- [[Server Configuration]]
-- [[Check In Configuration]]
+- [[Server|Server Configuration]]
+- [[Check In|Check In Configuration]]
