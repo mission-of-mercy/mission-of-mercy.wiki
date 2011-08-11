@@ -11,6 +11,8 @@ In the address bar type about:config then enter
 
 **Margins (string values)**
 
+*NOTE: The following values may need to be tweaked*
+
 ```
 print.print_margin_left: 0
 print.print_margin_right: 0
