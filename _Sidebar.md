@@ -5,6 +5,7 @@
 - [[Software Information]]
 - [[Benefits]]
 - [[Clinic Flow]]
+- [[Clinic's Using MoM]]
 
 ## Configuration Documents
 
