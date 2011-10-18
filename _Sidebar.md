@@ -7,7 +7,7 @@
 - [[Clinic Flow]]
 - [[Clinic's Using MoM]]
 
-## Configuration Documents
+## Deployment Docs
 
 - [[Server|Server Configuration]]
 - [[Check In|Check In Configuration]]
