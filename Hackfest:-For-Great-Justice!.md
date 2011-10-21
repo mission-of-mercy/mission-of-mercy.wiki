@@ -43,7 +43,7 @@ I use the GitHub issues tracker for both bug and feature work. There are [three 
 5. The group will take a look at your code and discuss it on the pull request.
 6. Once the task is completed, and tests are green, it will get merged in and the ticket will be closed.
 
-I don't think any of you are brand new to git / OSS, but if anything here sounds scary or confusing please let me know. I'd be more than happy to walk you through all of these steps.
+If anything here sounds scary or confusing please let me know. I'd be more than happy to walk you through all of these steps.
 
 ## The BIG Upgrade
 
