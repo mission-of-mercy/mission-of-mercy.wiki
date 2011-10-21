@@ -1,3 +1,5 @@
+![CATS](http://university.rubymendicant.com/images/landing.png)
+
 ## About the Hackfest
 
 As I am sure most of you already know, this is a three day event starting Friday (Oct 21) and officially ending 23:59:99 UTC Sunday (Oct 23) night.
