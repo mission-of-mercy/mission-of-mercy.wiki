@@ -2,7 +2,7 @@
 
 ## About the Hackfest
 
-As I am sure most of you already know, this is a three day event starting Friday (Oct 21) and officially ending 23:59:99 UTC Sunday (Oct 23) night.
+As I am sure most of you already know, this is a three day event starting Friday (Oct 21) and officially ending 23:59:99 UTC Sunday (Oct 23) night. If you haven't already, you can get more details and signup at [projects.mendicantuniversity.org](http://projects.mendicantuniversity.org/hackfest.html).
 
 ## About Mission of Mercy (The organization)
 
