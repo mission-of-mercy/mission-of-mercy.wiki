@@ -1,1 +1,2 @@
-## [Check In](http://vimeo.com/37907915)
+- [Check In](http://vimeo.com/37907915)
+- Check Out (Coming Soon)
