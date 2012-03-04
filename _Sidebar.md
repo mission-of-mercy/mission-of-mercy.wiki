@@ -6,6 +6,7 @@
 - [[Benefits]]
 - [[Clinic Flow]]
 - [[Clinic's Using MoM]]
+- [[Training Videos]]
 
 ## Deployment Docs
 
