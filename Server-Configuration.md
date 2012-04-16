@@ -8,7 +8,7 @@
 ## Dexis / Backup server
 
 - Create a windows (SAMBA) share that will house the Dexis database and be utilized as a backup for the MoM database.
-- Mount that share on the MoM server by running the following command: `mount -t cifs //192.168.1.150/share /xsrv -o dir_mode=0777,file_mode=0777,rw`, replacing `192.168.1.150/share` with the path to the SAMBA share.
+- TODO: Update with new mount instructions
 
 ## MoM Software
 
@@ -23,6 +23,6 @@
 2. Run the following command, replacing `/path/to/somedb.backup` with the correct path/file name
     
 ```bash
-pg_restore --host=localhost --dbname=mom-production --username=root /path/to/somedb.backup
+pg_restore --dbname=mom-production /path/to/somedb.backup
 ```
-*Note: The root password for postgres can be found in `/home/deploy/mom/shared/database.yml`*
+*Note: The password for postgres can be found in `/home/deploy/mom/shared/database.yml`*
