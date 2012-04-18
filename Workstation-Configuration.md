@@ -1,6 +1,6 @@
 ## Firefox Config
 
-### Printer Setup
+### Printer Setup (Check In ONLY)
 
 In the address bar type about:config then enter
 
@@ -31,3 +31,11 @@ print.print_headerleft: ””
 Turn off password / form history:
 
 > Edit > Preferences > Privacy > Use Custom Settings > Don’t remember anything!
+
+### SSL Certificates
+
+Most installs are either offline or use a self signed SSL certificate. Because of that Firefox will display a warning when the page is viewed. To add an exception:
+
+> Edit > Preferences > Advanced > Encryption > View Certificates > Servers (Tab) > Add Exception ...
+
+Add the IP or DNS address of the server in the box, then click "Get Certificate" and "Confirm Security Exception"
