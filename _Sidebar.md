@@ -11,4 +11,4 @@
 ## Deployment Docs
 
 - [[Server|Server Configuration]]
-- [[Check In|Check In Configuration]]
+- [[Workstations|Workstation Configuration]]
