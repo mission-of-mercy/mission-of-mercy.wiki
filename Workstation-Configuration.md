@@ -1,4 +1,4 @@
-# Firefox Configuration
+Mission of Mercy is designed and tested to work in [Firefox](firefox.com) with a few minor modifications.
 
 ## Printer Setup (Check In ONLY)
 
