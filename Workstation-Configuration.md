@@ -1,6 +1,6 @@
 Mission of Mercy is designed and tested to work in [Firefox](firefox.com) with a few minor modifications.
 
-## Printer Setup (Check In ONLY)
+## Printer Setup (Check In only)
 
 In the address bar type about:config then enter
 
