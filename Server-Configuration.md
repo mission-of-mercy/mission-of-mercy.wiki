@@ -1,21 +1,27 @@
+These instructions are written to be used with our preconfigured VMWare server image. If you'd like to acquire a copy of the server to use in your clinic please contact [Jordan Byron](mailto:jordan.byron@gmail.com) for more details.
+
 ## Nginx
 
+The nginx server is setup to respond to requests at `missionofmercy.local`. We recommend either setting up a DNS server or adding `missionofmercy.local` to each workstation's `/etc/hosts` file.
+
+Out of the box, nginx is setup to route all requests through SSL. We have created a self signed cert which can be used during the event. However if you'd like to use your own (which is recommended if you are exposing the server to the internet), follow these instructions:
+
 - Copy SSL certificate and key into `/home/deploy/mom/shared/ssl`
-- Uncomment and update SSL certificate and key lines in `/etc/nginx/conf/nginx.conf`
+- Update the SSL certificate and key lines in `/etc/nginx/conf/nginx.conf`
 - Update server name to match SSL certificates in `nginx.conf`
 - Restart nginx: `sudo /etc/init.d/nginx restart`
 
 ## Dexis / Backup server
 
 - Create a windows (SAMBA) share that will house the Dexis database and be utilized as a backup for the MoM database.
-- TODO: Update with new mount instructions
+- Edit the last line in `/etc/fstab` to use the correct IP address and username
 
 ## MoM Software
 
-- Get an updated copy of procedures.csv and copy into `/home/deploy/mom/current`
-- Run `rake procedures:import RAILS_ENV=production` on the server in `/home/deploy/mom/current`
+- Get an updated copy of [procedures.csv](https://github.com/mission-of-mercy/mission-of-mercy/blob/master/data/procedures.csv) and copy into `/home/deploy/mom/current`
+- Run `cd /home/deploy/mom/current && rake procedures:import RAILS_ENV=production`
 - Change administrator and general account passwords via the web application.
-- Add procedures and pre-meds via the web application [Must be logged in as an administrator]
+- Add prescriptions and pre-meds via the web application [Must be logged in as an administrator]
 
 ## Restoring from Backup
 
