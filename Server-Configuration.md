@@ -1,4 +1,4 @@
-These instructions are written to be used with our preconfigured VMWare server image. If you'd like to acquire a copy of the server to use for your clinic please contact [Jordan Byron](mailto:jordan.byron@gmail.com) for more details.
+These instructions are written to be used with our preconfigured VMWare server image. If you'd like to acquire a copy of the server to use for your clinic please contact [Jordan Byron](http://jordanbyron.com) for more details.
 
 ## Nginx
 
