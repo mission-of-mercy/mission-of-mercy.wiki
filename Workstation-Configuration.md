@@ -22,8 +22,8 @@ print.print_margin_top: -0.5
 **Header Information**
 
 ```
-print.print_footerleft: ”” 
-print.print_headerleft: ””
+print.print_footerleft: "" 
+print.print_headerleft: ""
 ```
 
 ## Form Security
