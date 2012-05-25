@@ -1,5 +1,9 @@
 These instructions are written to be used with our preconfigured VMWare server image. If you'd like to acquire a copy of the server to use for your clinic please contact [Jordan Byron](http://jordanbyron.com) for more details.
 
+# Pre-Clinic Setup
+
+Follow these steps to get your copy of the software up and running. Typically these steps should be done a month or two in advance of the clinic date.
+
 ## Nginx
 
 The nginx server is setup to respond to requests at `missionofmercy.local`. We recommend either setting up a DNS server or adding `missionofmercy.local` to each workstation's `/etc/hosts` file.
@@ -22,6 +26,8 @@ Out of the box, nginx is setup to route all requests through SSL. We have create
 - Run `cd /home/deploy/mom/current && rake procedures:import RAILS_ENV=production`
 - Change administrator and general account passwords via the web application.
 - Add prescriptions and pre-meds via the web application [Must be logged in as an administrator]
+
+# Tips and Tricks
 
 ## Restoring from Backup
 
