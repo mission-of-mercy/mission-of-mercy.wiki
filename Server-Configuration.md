@@ -30,7 +30,7 @@ Out of the box, nginx is setup to route all requests through SSL. We have create
 # Day of checklist
 
 - Is the date / time on the server correct?
-- Have you cleared the database>? (Administrator > Maintenance > Reset Clinic DB)
+- __First day only__ Have you cleared the database? (Administrator > Maintenance > Reset Clinic DB)
 - Have you confirmed the backups are running and good?
 
 # Tips and Tricks
