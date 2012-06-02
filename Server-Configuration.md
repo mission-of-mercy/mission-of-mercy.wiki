@@ -27,6 +27,12 @@ Out of the box, nginx is setup to route all requests through SSL. We have create
 - Change administrator and general account passwords via the web application.
 - Add prescriptions and pre-meds via the web application [Must be logged in as an administrator]
 
+# Day of checklist
+
+- Is the date / time on the server correct?
+- Have you cleared the database>? (Administrator > Maintenance > Reset Clinic DB)
+- Have you confirmed the backups are running and good?
+
 # Tips and Tricks
 
 ## Restoring from Backup
