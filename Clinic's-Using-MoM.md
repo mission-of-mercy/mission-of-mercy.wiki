@@ -11,7 +11,7 @@
 
 ### Rhode Island
 
-- June 2-3, 2012: Lincoln - [Performance Report](dropbox.jordanbyron.com/2012-rimom-stats.pdf)
+- June 2-3, 2012: Lincoln - [Performance Report](http://dropbox.jordanbyron.com/2012-rimom-stats.pdf)
 
 ### Minnesota
 
