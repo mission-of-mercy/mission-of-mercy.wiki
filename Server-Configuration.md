@@ -20,6 +20,10 @@ Out of the box, nginx is setup to route all requests through SSL. We have create
 - Create a windows (SAMBA) share that will house the Dexis database and be utilized as a backup for the MoM database.
 - Edit the last line in `/etc/fstab` to use the correct IP address and username
 
+```
+//192.168.1.252/data /mnt/xserver cifs rw,uid=deploy,gid=deploy,username=administrator,password=XXX 0 0
+```
+
 ## MoM Software
 
 - Get an updated copy of [procedures.csv](https://github.com/mission-of-mercy/mission-of-mercy/blob/master/data/procedures.csv) and copy into `/home/deploy/mom/current`
