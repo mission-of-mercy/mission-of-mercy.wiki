@@ -19,3 +19,5 @@
 ### Minnesota
 
 - August 17-18, 2012: Mankato
+
+[[Training Videos]]
