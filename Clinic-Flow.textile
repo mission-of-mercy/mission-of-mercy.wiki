@@ -32,4 +32,4 @@ Once patients are done receiving their treatment in a given area they then check
 
 Once all procedures have been entered the patient can be escorted to the exit. Their chart should be filed by the data entry volunteers and any additional paperwork, wavers or x-rays, stapled to it.
 
-[[Clinics Using MoM]]
+Next: [[Clinics Using MoM]]
