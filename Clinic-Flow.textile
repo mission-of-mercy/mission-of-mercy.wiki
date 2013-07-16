@@ -26,12 +26,8 @@ h2. Treatment Areas
 
 The last stop in the patient’s journey is in the main clinic. Here every treatment area will have at least one station for checkout. Larger treatment areas should have more than one. As a general rule of thumb any row of chairs should have at least one computer for checkout.  It is helpful to have at least two data entry volunteers at each checkout station. This allows for one volunteer to leave if necessary without shutting down the checkout station. 
 
-Once patients are done receiving their treatment in a given area they then checkout. This process can take a few minutes so having a chair for the patient to sit in is a good idea. Data entry volunteers should take the patient’s chart and look them up in the system. If this is the first time they are checking out* they will be asked a few survey questions. Then the volunteers will read the patients chart, confirm treatment, and enter all their procedures into the system.
+Once patients are done receiving their treatment in a given area they then checkout. This process can take a few minutes so having a chair for the patient to sit in is a good idea. Data entry volunteers should take the patient’s chart and look them up in the system. If this is the first time they are checking out* they will be asked a few survey questions. Then the volunteers will read the patients chart, confirm treatment, and enter all their procedures and any prescriptions into the system.
 
 *Patients can check out several times if they are having several procedures done in different areas. The patient should check out before leaving one area for treatment in another. This ensures that all procedures will be collected accurately. 
 
 Once all procedures have been entered the patient can be escorted to the exit. Their chart should be filed by the data entry volunteers and any additional paperwork, wavers or x-rays, stapled to it.
-
-h2. Pharmacy
-
-If a patient was prescribed medicine that is being filled at the clinic they should then go to pick it up. Another computer station should be setup in the pharmacy area and a data entry volunteer or pharmacist will look the patient up via chart number and flag which prescriptions they are being given.
