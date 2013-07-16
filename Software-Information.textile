@@ -20,7 +20,7 @@ The current version of MoM works with Dexis, Kodak, and CDR. The Dexis interface
 
 h2. Pre-Clinic Software Setup
 
-Every year an update virtual image is created with all of the project's dependencies installed on a linux server. States wishing to use the software just need to contact the project's maintainer for a copy.
+Every year an update virtual image is created with all of the project's dependencies installed on a linux server. States wishing to use the VM, and skip having to configure the software themselves, can contact the project's maintainer for a copy.
 
 h2. Computer Setup
 
