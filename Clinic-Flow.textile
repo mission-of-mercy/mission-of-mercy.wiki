@@ -31,3 +31,5 @@ Once patients are done receiving their treatment in a given area they then check
 *Patients can check out several times if they are having several procedures done in different areas. The patient should check out before leaving one area for treatment in another. This ensures that all procedures will be collected accurately. 
 
 Once all procedures have been entered the patient can be escorted to the exit. Their chart should be filed by the data entry volunteers and any additional paperwork, wavers or x-rays, stapled to it.
+
+[[Clinics Using MoM]]
