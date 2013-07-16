@@ -12,7 +12,7 @@ The current version of MoM was specifically tailored for the CT clinic. As a res
 
 There will be cases when the software will need to be modified. Ideally this would be done by a local volunteer who is familiar with the Ruby programing language. That local programmer can coordinate with the MoM project’s maintainer and create a specially customized version of MoM for their clinic. 
 
-Even if changes are not necessary a local programmer should be sought out for day-of support and pre-clinic configuration. Remember that once integrated, the software / technology becomes a vital part of the clinic’s flow. Any downtime results in less patients being seen during the clinic’s operating hours.
+Even if changes are not necessary a local programmer should be sought out for day-of support and pre-clinic configuration. Remember that once integrated, the software / technology becomes a vital part of the clinic’s flow. Any downtime results in less patients being seen during the clinic’s operating hours. 
 
 h2. Digital X-Ray
 
