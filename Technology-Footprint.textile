@@ -1,17 +1,17 @@
 Implementing the MoM software requires a larger than normal technology footprint during clinic operating hours. The following hardware is required to run a two day clinic which expects to see roughly 2,000 patients:
 
 * Dedicated Server to host the MoM software
-* 14~16 Desktop / Laptop computers capable of web-browsing
+* 18-20 Desktop / Laptop computers capable of web-browsing
 * 6 Desktop computers capable of running Dexis (for digital x-rays)
 * 2 Laptops for mobile x-ray capable of running Dexis
-* 3 Black and white laser printers at Check-In for patient charts
+* 5 Black and white laser printers at Check-In for patient charts
 * 3 Color inkjet printers for printing digital x-rays
 * Wireless routers to cover the areas where the mobile x-rays units will operate
 * Complete wired network connecting every station to the dedicated server
 ** Please note this includes cabling, switches, etc.
 * Power to every station
 
-Such a large technology footprint requires a dedicated support team to setup, maintain, and tear down for each clinic. During clinic operating hours it is recommended that at least 2-3 dedicated support personnel are on site to provide assistance. 
+Such a large technology footprint requires a dedicated support team to setup, maintain, and tear down for each clinic. During clinic operating hours it is recommended that at least 2 dedicated support personnel are on site to provide assistance. 
 
 The CT Mission of Mercy was fortunate enough to find an IT vendor who specializes in dental technology integration to both provide hardware and human support for the clinic. This was vital in making the software solution affordable. 
 
