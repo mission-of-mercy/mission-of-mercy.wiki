@@ -25,9 +25,9 @@ Add the IP or DNS address of the server in the box, then click "Get Certificate"
 
 ## Digital X-Ray Workstations 
 
-### Using Shick CDR
+### Using Schick CDR / Apterix
 
-For CDR Integration to work you have to disable all tabs in Firefox. First go to:
+For this integration to work you have to disable all tabs in Firefox. First go to:
 
 > Edit > Preferences > Tabs
 
