@@ -9,23 +9,6 @@ In the address bar type about:config then enter
 - Right click in the white space and select New > Boolean
 - Create a new string called `print.always_print_silent` and set it to `True`
 
-**Margins (string values)**
-
-*NOTE: The following values may need to be tweaked*
-
-```
-print.print_margin_left: 0
-print.print_margin_right: 0
-print.print_margin_top: -0.5
-```
-
-**Header Information**
-
-```
-print.print_footerleft: "" 
-print.print_headerleft: ""
-```
-
 ## Form Security
 
 Turn off password / form history:
